@@ -1,0 +1,244 @@
+/* General Reset */
+/* Remove default margin and padding from all elements and set box-sizing to border-box */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style for the whole page's body */
+body {
+    font-family: Arial, sans-serif;  /* Set font */
+    background-color: #f4f4f4;       /* Light gray background for the page */
+}
+
+/* Header Styles */
+/* Container for header content */
+.header {
+    background-color: #800000; /* Maroon background color */
+    color: white;              /* White text color */
+    text-align: center;        /* Center text horizontally */
+    padding: 20px;             /* Space inside the header */
+}
+
+/* Navigation container inside the header */
+.nav {
+    margin-top: 10px; /* Space above navigation links */
+}
+
+/* Navigation links styling */
+.nav a {
+    color: white;              /* White text for links */
+    text-decoration: none;     /* Remove underline */
+    margin: 0 15px;            /* Space left and right */
+    font-weight: bold;         /* Bold text */
+}
+
+/* Hero Section */
+/* Large introductory area with background and padding */
+.hero {
+    background-color: #ffe6e6; /* Light pink background */
+    text-align: center;        /* Center the content */
+    padding: 40px 20px;        /* Top-bottom and left-right padding */
+}
+
+/* Feature Section */
+/* Used for highlighted sections with centered content */
+.feature {
+    text-align: center;        /* Center text */
+    padding: 30px 20px;        /* Padding around content */
+}
+
+/* Images inside feature section */
+/* Responsive image sizing and rounded corners */
+.feature img {
+    max-width: 50%;            /* Limit image width to 50% of container */
+    height: auto;              /* Maintain aspect ratio */
+    margin-top: 15px;          /* Space above image */
+    margin-bottom: 15px;       /* Space below image */
+    border-radius: 25px;       /* Rounded corners */
+}
+
+/* Tourist Spots Section */
+/* Container styling for each tourist spot */
+.spot {
+    background-color: white;   /* White background */
+    margin: 20px;              /* Space outside the spot container */
+    padding: 20px;             /* Space inside */
+    border: 1px solid #ddd;    /* Light gray border */
+}
+
+/* Images inside each tourist spot */
+/* Responsive with fixed max width and centered */
+.spot img {
+    width: 100%;               /* Full width of container */
+    max-width: 400px;          /* Max width limit */
+    height: auto;              /* Maintain aspect ratio */
+    display: block;            /* Make image behave like block element */
+    margin: 15px auto;         /* Center horizontally with vertical spacing */
+    border-radius: 25px;
+}
+
+.spot p, h3 {
+    text-align: center;
+}
+/* Product Grid using Flexbox */
+/* Layout container to organize product cards */
+.product-grid {
+    display: flex;             /* Use flexbox layout */
+    flex-wrap: wrap;           /* Allow items to wrap to next line */
+    justify-content: space-between; /* Space evenly between items */
+    padding: 20px;             /* Padding inside grid container */
+}
+
+/* Individual product card styling */
+.product-card {
+    background-color: white;   /* White background for product card */
+    border: 1px solid #ccc;    /* Light border */
+    width: 23%;                /* Each card takes about 1/4th width */
+    margin-bottom: 20px;       /* Space below cards */
+    padding: 15px;             /* Padding inside cards */
+    text-align: center;        /* Center content */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+}
+
+/* Product images inside cards */
+/* Fixed height with cover fit */
+.product-card img {
+    width: 100%;               /* Full width of card */
+    height: 150px;             /* Fixed height */
+    object-fit: cover;         /* Crop and fill without distortion */
+    margin-bottom: 10px;       /* Space below image */
+}
+
+/* Product title styling */
+.product-card h4 {
+    font-size: 16px;           /* Font size for product name */
+    margin: 10px 0 5px;        /* Space above and below title */
+}
+
+/* Paragraphs inside product card */
+/* Space between description and price */
+.product-card p {
+    margin: 5px 0;             /* Vertical margin */
+}
+
+/* Add to Cart button inside product card */
+.product-card button {
+    background-color: #800000; /* Maroon background */
+    color: white;              /* White text */
+    border: none;              /* No border */
+    padding: 8px 12px;         /* Button padding */
+    margin-top: 10px;          /* Space above button */
+    margin-right: 5px;
+    cursor: pointer;           /* Cursor changes to pointer on hover */
+}
+
+/* Button hover effect for better UX */
+.product-card button:hover {
+    background-color: #a00000; /* Darker maroon on hover */
+}
+
+/* Footer Styling */
+/* Container at the bottom */
+.footer {
+    background-color: #800000; /* Maroon background */
+    color: white;              /* White text */
+    text-align: center;        /* Center content */
+    padding: 15px;             /* Padding inside footer */
+    margin-top: 30px;          /* Space above footer */
+}
+
+/* Contact Page Styles */
+
+/* Container for main section and sidebar (flex layout) */
+.container {
+    display: flex;             /* Flexbox layout */
+    padding: 20px;             /* Padding around container */
+    gap: 20px;                 /* Space between flex children */
+}
+
+/* Main Contact Section styling */
+/* Takes most width of container */
+.contact-section {
+    flex: 4;                  /* Takes 4 parts out of total 5 */
+    background-color: white;  /* White background */
+    padding: 20px;            /* Padding inside section */
+    border: 1px solid #ddd;   /* Light gray border */
+}
+
+/* Sidebar styling */
+/* Takes smaller portion of container */
+.sidebar {
+    flex: 1;                  /* Takes 1 part out of total 5 */
+    background-color: white;  /* White background */
+    padding: 20px;            /* Padding inside sidebar */
+    border: 1px solid #ddd;   /* Light gray border */
+    text-align: center;       /* Center text inside sidebar */
+}
+
+/* Sidebar image styling */
+/* Aspect ratio and styling for profile or related image */
+.sidebar img {
+    width: 100%;               /* Full width of sidebar */
+    aspect-ratio: 3 / 4;       /* Keep aspect ratio 3:4 */
+    object-fit: cover;         /* Crop to cover the area */
+    border-radius: 8px;        /* Rounded corners */
+    margin-bottom: 15px;       /* Space below image */
+}
+
+/* Contact Banner styling */
+/* Banner at the top of contact section */
+.contact-banner {
+    background-color: #ffe6e6; /* Light pink background */
+    padding: 15px;             /* Padding inside banner */
+    margin-bottom: 20px;       /* Space below banner */
+    text-align: center;        /* Center the text */
+    font-weight: bold;         /* Bold font */
+    font-size: 1.2em;          /* Slightly larger font */
+}
+
+/* Form element styling */
+
+/* Label styling for inputs */
+form label {
+    font-weight: bold;         /* Make labels bold */
+    display: block;            /* Make labels take full width */
+    margin-top: 10px;          /* Space above labels */
+}
+
+/* Input and textarea styling */
+form input, form textarea {
+    width: 100%;               /* Full width inside form */
+    padding: 8px;              /* Padding inside inputs */
+    margin-top: 5px;           /* Space above inputs */
+    border: 1px solid #ccc;    /* Light border */
+    border-radius: 4px;        /* Slightly rounded corners */
+}
+
+/* Submit button styling inside form */
+form button {
+    margin-top: 15px;          /* Space above button */
+    background-color: #800000; /* Maroon background */
+    color: white;              /* White text */
+    border: none;              /* Remove border */
+    padding: 10px 20px;        /* Button padding */
+    cursor: pointer;           /* Pointer cursor on hover */
+}
+
+/* Hover effect for submit button */
+form button:hover {
+    background-color: #a00000; /* Darker maroon on hover */
+}
+
+/* Location and contact info styles */
+/* Styling for location/contact info container */
+.location-contact {
+    margin-top: 30px;          /* Space above this section */
+    font-size: 0.9em;          /* Slightly smaller font size */
+}
+
+/* Header inside location/contact info */
+.location-contact h3 {
+    margin-bottom: 10px;       /* Space below heading */
+}
